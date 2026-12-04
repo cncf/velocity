@@ -60,7 +60,7 @@
       'iptecharch', 'ray-project', 'kuberay-project', 'praxis-proxy', 'ai-runway', 'agent-substrate',
       'agent-substrate-plugins', 'k2s-project', 'vm-api', 'openrl-dev', 'gvisor', 'caipe-io', 'matrixhub-ai',
       'strimzi-incubator', 'dapr-sandbox', 'konveyor-ecosystem', 'kubeslice-ent', 'kairos-community',
-      'oscal-compass-demos', 'flatcar-hub', 'ai-openshell'
+      'oscal-compass-demos', 'flatcar-hub', 'ai-openshell', 'agentregistry-dev'
     )
     OR repo.name IN (
       'joeythesaint/cgl-specification','cncf/cross-cloud', 'deislabs/oras', 'shizhMSFT/oras',
