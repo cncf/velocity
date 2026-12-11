@@ -77,7 +77,7 @@ where
       'runmedev', 'tokenetes', 'bootc-dev', 'composefs', 'kubefleet-dev', 'meshery-extensions', 'HolmesGPT',
       'opentofu', 'opentffoundation', 'openterraform', 'cadence-workflow', 'kagent-dev', 'urunc-dev',
       'xregistry', 'CloudNativeAI', 'modelpack', 'oauth2-proxy', 'oxia-db', 'cedar-policy', 'project-dalec',
-      'openchoreo', 'choreo-idp', 'CoHDI', 'istio-ecosystem', 'agones-dev', 'kai-scheduler', 'velero-io',
+      'openchoreo', 'choreo-idp', 'openriti-platform', 'CoHDI', 'istio-ecosystem', 'agones-dev', 'kai-scheduler', 'velero-io',
       'openeverest', 'nmstate', 'higress-group', 'llm-d', 'thanos-community', 'kube-bind',
       'CurvineIO', 'sdcio', 'iptecharch', 'ray-project', 'kuberay-project', 'praxis-proxy', 'ai-runway',
       'agent-substrate', 'agent-substrate-plugins', 'k2s-project', 'vm-api', 'openrl-dev', 'gvisor',

@@ -84,7 +84,7 @@ WHERE
       'hyperlight-dev', 'cozystack', 'kitops-ml', 'SlimPlanet', 'spinframework', 'container2wasm', 'modelpack',
       'runmedev', 'tokenetes', 'bootc-dev', 'composefs', 'kubefleet-dev', 'meshery-extensions', 'opentofu', 'kai-scheduler',
       'opentffoundation', 'openterraform', 'cadence-workflow', 'kagent-dev', 'urunc-dev', 'xregistry', 'CloudNativeAI',
-      'oxia-db', 'cedar-policy', 'project-dalec', 'interlink-hq', 'openchoreo', 'choreo-idp', 'CoHDI', 'istio-ecosystem',
+      'oxia-db', 'cedar-policy', 'project-dalec', 'interlink-hq', 'openchoreo', 'choreo-idp', 'openriti-platform', 'CoHDI', 'istio-ecosystem',
       'velero-io', 'openeverest', 'nmstate', 'higress-group', 'llm-d', 'thanos-community',
       'kube-bind', 'CurvineIO', 'sdcio', 'ray-project', 'kuberay-project', 'iptecharch', 'praxis-proxy', 'ai-runway',
       'agent-substrate', 'agent-substrate-plugins', 'k2s-project', 'vm-api', 'openrl-dev', 'gvisor',
