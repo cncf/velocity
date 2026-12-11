@@ -187,7 +187,7 @@ chaosblade-io,ChaosBlade
 chaoss,CHAOSS
 chef,Chef
 chimera-kube,kubewarden
-choreo-idp,OpenChoreo
+choreo-idp,OpenRiti
 chrome-enhanced-history,Chromium
 chromium,Chromium
 chromiumify,Chromium
@@ -526,7 +526,7 @@ open-workflow-specification,Serverless Workflow
 openGemini,openGemini
 openai,OpenAI
 openbmp,OpenBMP
-openchoreo,OpenChoreo
+openchoreo,OpenRiti
 openclaw,OpenClaw
 opencontainers,OCI
 opencord,CORD

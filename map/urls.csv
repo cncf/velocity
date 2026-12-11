@@ -756,7 +756,6 @@ Open vSwitch,openvswitch.org
 OpenAI,openai.com
 OpenAI Triton backend for Intel GPUs,github.com/intel/intel-xpu-backend-for-triton
 OpenBMP,gitter.im/openbmp
-OpenChoreo,openchoreo.dev
 OpenCilk,opencilk.org
 OpenClaw,openclaw.ai
 OpenCode,opencode.ai
@@ -779,6 +778,7 @@ OpenMMLab,github.com/open-mmlab
 OpenMetrics,openmetrics.io
 OpenRCT2,openrct2.website
 OpenRL,openrl.dev
+OpenRiti,openchoreo.dev
 OpenSDS,opensds.io
 OpenSSL,openssl.org
 OpenSearch Project,opensearch.org
